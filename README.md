@@ -23,8 +23,8 @@ My work sits at the intersection of **ML Systems, Cloud Infrastructure, and Reli
 
 ### Preprint
 
-**Silence Is Not Guilt: Fault-Correlated Missing Telemetry as a Shortcut in Learned Root-Cause Localization**
-*Zenodo Preprint, 2026* — [DOI: 10.5281/zenodo.24119744](https://doi.org/10.5281/zenodo.24119744)
+**Silence Is Not Guilt: Fault-Correlated Missing Telemetry as a Shortcut in Learned Root-Cause Localization**<br>
+*Zenodo Preprint, 2026* · [DOI: 10.5281/zenodo.24119744](https://doi.org/10.5281/zenodo.24119744)
 
 > Across 213 fault-injection incidents on an 8-service microservice benchmark and 9 pre-registered studies, we show that learned root-cause localizers exploit missing telemetry as a spurious shortcut, blaming whichever service goes silent. Training with innocent-silence perturbations removes the shortcut and recovers **+37.1 points** in localization accuracy.
 
