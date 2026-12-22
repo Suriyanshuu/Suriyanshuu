@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Suriyanshu Satapathy — Computer Science, ML Systems, Cloud Infrastructure">
+  <defs>
+    <linearGradient id="topAccentLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#218bff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0.75"/>
+    </linearGradient>
+    <pattern id="dotGridLight" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#d0d7de" opacity="0.7"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="1" y="1" width="878" height="218" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <!-- Canvas -->
+    <rect x="1" y="1" width="878" height="218" rx="10" fill="#ffffff"/>
+    <!-- Subtle right-side grid texture -->
+    <rect x="570" y="1" width="309" height="218" fill="url(#dotGridLight)"/>
+    <!-- Top accent hairline -->
+    <rect x="1" y="1" width="878" height="2.5" fill="url(#topAccentLight)"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="878" height="218" rx="10" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Left Content Column -->
+  <!-- Kicker -->
+  <circle cx="44" cy="37" r="3.5" fill="#1a7f37"/>
+  <text x="57" y="41" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">
+    COMPUTER SCIENCE · ML SYSTEMS · CLOUD INFRASTRUCTURE
+  </text>
+
+  <!-- Display Name -->
+  <text x="40" y="88" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="650" letter-spacing="-0.6">
+    Suriyanshu Satapathy
+  </text>
+
+  <!-- Tagline -->
+  <text x="40" y="116" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400">
+    Building verifiable ML systems, privacy-preserving FL, and cloud infrastructure.
+  </text>
+  <text x="40" y="138" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2">
+    calibrated routing · deterministic checks · fault-tolerant observability
+  </text>
+
+  <!-- Divider -->
+  <line x1="40" y1="156" x2="544" y2="156" stroke="#eaeef2" stroke-width="1"/>
+
+  <!-- Affiliation Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    <rect x="40" y="170" width="140" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="110" y="187" fill="#24292f" text-anchor="middle">Silicon University</text>
+
+    <rect x="190" y="170" width="194" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="287" y="187" fill="#24292f" text-anchor="middle">Research · IIT Bhubaneswar</text>
+
+    <rect x="394" y="170" width="150" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="469" y="187" fill="#24292f" text-anchor="middle">Cloud · Logile Inc</text>
+  </g>
+
+  <!-- Right Systems Topology Schematic -->
+  <g>
+    <rect x="604" y="26" width="242" height="168" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="618" y="45" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8">SYS.GRAPH // VERIFY</text>
+    <circle cx="808" cy="41.5" r="2.8" fill="#1a7f37"/>
+    <text x="816" y="45" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">OK</text>
+    <line x1="604" y1="54" x2="846" y2="54" stroke="#e1e4e8" stroke-width="1"/>
+
+    <!-- Graph Edges -->
+    <g fill="none" stroke-width="1.2">
+      <!-- Base muted edges -->
+      <path d="M 642 90 C 674 90, 686 78, 718 78" stroke="#afb8c1"/>
+      <path d="M 642 134 C 674 134, 686 112, 718 112" stroke="#afb8c1"/>
+      <path d="M 642 134 C 674 134, 686 142, 718 142" stroke="#afb8c1"/>
+      <path d="M 730 78 C 762 78, 774 94, 804 94" stroke="#afb8c1"/>
+      <path d="M 730 142 C 762 142, 774 130, 804 130" stroke="#afb8c1"/>
+      <path d="M 730 112 C 762 112, 774 130, 804 130" stroke="#afb8c1" stroke-dasharray="3 3"/>
+
+      <!-- Active verified path -->
+      <path d="M 642 90 C 674 90, 686 112, 718 112" stroke="#0969da" stroke-width="1.6"/>
+      <path d="M 730 112 C 762 112, 774 94, 804 94" stroke="#1a7f37" stroke-width="1.6"/>
+    </g>
+
+    <!-- Layer 1 Nodes -->
+    <circle cx="636" cy="90" r="5.5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <circle cx="636" cy="134" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+
+    <!-- Layer 2 Nodes -->
+    <circle cx="724" cy="78" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+    <circle cx="724" cy="112" r="6" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+    <circle cx="724" cy="112" r="2.2" fill="#0969da"/>
+    <circle cx="724" cy="142" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+
+    <!-- Layer 3 Nodes -->
+    <circle cx="810" cy="94" r="10.5" fill="none" stroke="#1a7f37" stroke-width="1" stroke-opacity="0.28"/>
+    <circle cx="810" cy="94" r="6" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+    <circle cx="810" cy="94" r="2.3" fill="#1a7f37"/>
+    <circle cx="810" cy="130" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="1.3"/>
+
+    <!-- Node captions -->
+    <g fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" text-anchor="middle">
+      <text x="636" y="162">INGEST</text>
+      <text x="724" y="162">ROUTE / DP</text>
+      <text x="810" y="162">EVIDENCE</text>
+    </g>
+
+    <!-- Bottom schematic bar -->
+    <line x1="604" y1="173" x2="846" y2="173" stroke="#e1e4e8" stroke-width="1"/>
+    <text x="618" y="187" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8">
+      github.com/Suriyanshuu
+    </text>
+    <text x="832" y="187" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" text-anchor="end">
+      UTC+05:30
+    </text>
+  </g>
+</svg>
